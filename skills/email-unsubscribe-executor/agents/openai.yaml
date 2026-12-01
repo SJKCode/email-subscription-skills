@@ -1,0 +1,6 @@
+interface:
+  display_name: "Email Unsubscribe Executor"
+  short_description: "Safely execute reviewed unsubscribe selections"
+  default_prompt: "Use $email-unsubscribe-executor to validate and prepare my selected subscriptions for confirmed removal."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,4 @@
+Subscription / list,Decision,Classification,Category,Observed messages,Average per week,Latest received,Latest subject,Sender names,Sender emails,Platform,Unsubscribe methods,Header verified,Preference centre,Confidence,Action status,Evidence / notes,Evidence message ID
+Morning Brief,Unsubscribe,subscription,Newsletter,3,1.5,2026-01-09T08:00:00Z,Friday morning brief,Morning Brief,brief@example.test,ExampleESP,https-one-click,Yes,No,High,,List headers verified,m03
+Example Shop offers,Keep,subscription,Marketing,2,1.0,2026-01-10T11:30:00Z,Weekend offers,Example Shop,mail@shop.test,MailCloud,https; preference-centre,Yes,Yes,High,,Promotional stream,m05
+Example Meals review requests,Unsubscribe,optional-service,Optional service notification,2,1.0,2026-01-13T18:00:00Z,Tell us about your order,Example Meals,notify@meal.test,First-party,preference-centre,No,Yes,Medium,,Optional review prompt,m08
